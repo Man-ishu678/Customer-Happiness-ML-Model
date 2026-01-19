@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data
+data/processed/
+data/raw/*.csv
+
+# Models
+models/*.pkl
+models/*.json
+
+# Notebooks
+.ipynb_checkpoints/
